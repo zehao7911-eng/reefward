@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#156f85">
+<meta name="description" content="Plant a living coral garden. Turn the tide, send a little nourishment, and watch a whole reef come alive.">
+<title>Reefward</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" data-mode="boot">
+ <div id="sea" role="img" aria-label="A living 3D coral garden with tropical fish"></div>
+ <div id="sunwash" aria-hidden="true"></div>
+ <header id="hud" hidden>
+  <div class="place"><span id="chapter"></span><strong id="reef-name"></strong></div>
+  <div id="goal" aria-live="polite"></div>
+  <button id="pause" class="small" aria-label="Pause">Ⅱ</button>
+ </header>
+ <div id="sockets" hidden aria-label="Coral planting beds"></div>
+ <output id="toast" aria-live="polite"></output>
+ <div id="intro" hidden><div><span id="film-tag"></span><strong id="film-title"></strong></div><button id="skip" class="small">Skip</button></div>
+ <footer id="tools" hidden>
+  <div id="seed-tray" aria-label="Choose a coral"></div>
+  <div id="current" aria-label="Current controls">
+   <button class="current-step" id="turn-left" aria-label="Turn current left">‹</button>
+   <div id="dial" tabindex="0" role="slider" aria-label="Current direction" aria-valuemin="0" aria-valuemax="359" aria-valuenow="0"><div id="needle"></div><span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span></div>
+   <button class="current-step" id="turn-right" aria-label="Turn current right">›</button>
+  </div>
+  <button id="feed" aria-label="Send nutrients"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 3C11 7 5 13 5 18a9 9 0 0 0 18 0c0-5-6-11-9-15z" fill="currentColor"/><path d="M10 18q0 5 5 5" fill="none" stroke="#255f68" stroke-width="2.3" stroke-linecap="round"/></svg><span>Feed</span></button>
+  <p id="hint">Plant a coral. Let it bloom.</p>
+ </footer>
+ <section id="panel" aria-label="Reef menu">
+  <span id="eyebrow">A LITTLE CARE. A WORLD OF LIFE.</span>
+  <h1 id="title">REEFWARD</h1>
+  <p id="description">Plant. Nourish. Watch life return.</p>
+  <div id="rating" hidden></div>
+  <div id="progress" hidden></div>
+  <div id="actions"><button id="primary">Grow a reef <span aria-hidden="true">↗</span></button><button id="secondary" hidden></button></div>
+  <p id="reward-note" hidden></p>
+ </section>
+ <dialog id="journal" aria-label="Reef journal"><header><div><span>THE LIVING REEF</span><h2>Visitors</h2></div><button id="close-journal" class="small" aria-label="Close journal">×</button></header><div id="species-grid"></div></dialog>
+ <div id="corner"><button id="book" class="small" aria-label="Open reef journal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5Q7 2 3 5v14q5-3 9 0 4-3 9 0V5q-5-3-9 0v14"/></svg></button><button id="sound" class="small" aria-label="Mute sound">♪</button></div>
+</main>
+<script src="vendor/three.min.js"></script>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

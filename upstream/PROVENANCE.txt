@@ -1,0 +1,26 @@
+Upstream game: lifecycler by Cooper Reiff (cxreiff)
+Repository: https://github.com/cxreiff/lifecycler
+Pinned commit: c7b72421f5bd1109de6c6641c5188ee37adb5351
+License option selected: MIT
+Original package license expression: MIT OR Apache-2.0 OR CC0-1.0
+
+Actual gameplay code reused by porting to life-source.mjs:
+- src/creatures/behavior.rs — detect_pellet minimum-distance ranking.
+- src/creatures/fish_behavior.rs — behavior_seek_pellet, distance threshold,
+  fourfold pursuit speed, satiation gain and capacity guard.
+- src/creatures/lifecycle.rs — age tick, satiation decrease and fed bulk growth.
+- src/pellets.rs — food pellet and bounded-lifetime concept.
+
+Reefward changes coordinates and speed scale for a three-dimensional reef,
+makes food drift in the chosen current, resolves single-consumer food events,
+and replaces mortality with continued foraging. Original source snapshots are
+included for traceability. The game runs the port during real gameplay.
+
+New code handles coral types and nutrient delivery, six reef layouts,
+restoration objectives, camera cinematics, journal, saves and host integration.
+No original lifecycler model, texture or recorded audio is included.
+
+Applied skills: open-source-game-reference, game-development, 3d-games,
+web-games, mobile-games, game-art, game-design. Local source catalog search,
+upstream license/code inspection, fixed-step simulation, capped fish and
+particles, large touch targets and browser checks followed those skills.
